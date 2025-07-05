@@ -3,5 +3,8 @@
 실제 운영 환경을 가정한 문제 해결 경험과 판단 기준을 기록함으로써, 단순한 기능 구현을 넘어 지속 가능한 서비스 설계와 운영 안정성 확보에 초점을 맞췄습니다.
 
 ## 쿠폰
----
- 
+- [[성능 개선] 쿠폰 발급 개선 ‐ 1. Lock 기반 제어 도입](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0%5D-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EA%B0%9C%EC%84%A0-%E2%80%90-1.-Lock-%EA%B8%B0%EB%B0%98-%EC%A0%9C%EC%96%B4-%EB%8F%84%EC%9E%85)
+
+- [[성능 개선] 쿠폰 발급 개선 ‐ 2. Lock 제거를 통한 Redis 원자적 처리](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0%5D-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EA%B0%9C%EC%84%A0-%E2%80%90-2.-Lock-%EC%A0%9C%EA%B1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-Redis-%EC%9B%90%EC%9E%90%EC%A0%81-%EC%B2%98%EB%A6%AC)
+
+- [[성능 개선] 쿠폰 발급 개선 ‐ 3. 이벤트 기반 비동기 처리로 성능 개선](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%5D-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EA%B0%9C%EC%84%A0-%E2%80%90-3.-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC%EB%A1%9C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
