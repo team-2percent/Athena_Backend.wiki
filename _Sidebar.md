@@ -6,6 +6,7 @@
       <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능개선%5D-쿠폰-발급-개선-‐-1.-Lock-기반-제어-도입">[성능 개선] 쿠폰 발급 개선 ‐ 1. Lock 기반 제어 도입</a></li>
       <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능개선%5D-쿠폰-발급-개선-‐-2.-Lock-제거를-통한-Redis-원자적-처리">[성능 개선] 쿠폰 발급 개선 ‐ 2. Lock 제거를 통한 Redis 원자적 처리</a></li>
       <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-쿠폰-발급-개선-‐-3.-이벤트-기반-비동기-처리로-성능-개선">[성능 개선] 쿠폰 발급 개선 ‐ 3. 이벤트 기반 비동기 처리로 성능 개선</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-쿠폰-발급-개선-‐-4.-이벤트-구조-개선-및-보상-트랜잭션-설계">[성능 개선] 쿠폰 발급 개선 ‐ 4. 이벤트 구조 개선 및 보상 트랜잭션 설계</a></li>
     </ul>
   </details>
   <details>
