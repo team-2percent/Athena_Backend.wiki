@@ -36,7 +36,7 @@
   <details>
     <summary>쿠폰</summary>
     <ul>
-      <li><a href="/team-2percent/Athena_Backend/wiki/%5B트러블슈팅%5D-쿠폰-발급-비동기-리스너-예외-누락-문제">[트러블슈팅] 쿠폰 발급 비동기 리스너 예외 누락 문제</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B트러블-슈팅%5D-쿠폰-발급-비동기-리스너-예외-누락-문제">[트러블 슈팅] 쿠폰 발급 비동기 리스너 예외 누락 문제</a></li>
     </ul>
   </details>
   <details>
