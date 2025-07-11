@@ -13,6 +13,8 @@
 
 - [[성능 개선] 쿠폰 발급 개선 ‐ 5. 쿠폰 재고 관리 전략](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%5D-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EA%B0%9C%EC%84%A0-%E2%80%90-5.-%EC%BF%A0%ED%8F%B0-%EC%9E%AC%EA%B3%A0-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5)
 
+- [[성능 개선] 쿠폰 발급 개선 ‐ 6. 쿠폰 재고 동기화 실패 재시도 전략](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%5D-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EA%B0%9C%EC%84%A0-%E2%80%90-6.-%EC%BF%A0%ED%8F%B0-%EC%9E%AC%EA%B3%A0-%EB%8F%99%EA%B8%B0%ED%99%94-%EC%8B%A4%ED%8C%A8-%EC%9E%AC%EC%8B%9C%EB%8F%84-%EC%A0%84%EB%9E%B5)
+
 ## 결제
 
 ## 알림
