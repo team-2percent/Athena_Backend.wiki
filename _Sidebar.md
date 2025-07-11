@@ -36,10 +36,7 @@
   <details>
     <summary>쿠폰</summary>
     <ul>
-<!-- 사이드바에 페이지를 추가하고 싶으시면 이 줄과, 두 번째 줄 아래를 삭제하시면 됩니다!
-      <li><a href="/wiki/쿠폰-트러블슈팅1">쿠폰 트러블 슈팅 1</a></li>
-      <li><a href="/wiki/쿠폰-트러블슈팅2">쿠폰 트러블 슈팅 2</a></li>
---> 
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B트러블슈팅%5D-쿠폰-발급-비동기-리스너-예외-누락-문제">[트러블슈팅] 쿠폰 발급 비동기 리스너 예외 누락 문제</a></li>
     </ul>
   </details>
   <details>
