@@ -9,6 +9,8 @@
       <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-쿠폰-발급-개선-‐-4.-이벤트-구조-개선-및-보상-트랜잭션-설계">[성능 개선] 쿠폰 발급 개선 ‐ 4. 이벤트 구조 개선 및 보상 트랜잭션 설계</a></li>
       <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-쿠폰-발급-개선-‐-5.-쿠폰-재고-관리-전략">[성능 개선] 쿠폰 발급 개선 ‐ 5. 쿠폰 재고 관리 전략</a></li>
       <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-쿠폰-발급-개선-‐-6.-쿠폰-재고-동기화-실패-재시도-전략">[성능 개선] 쿠폰 발급 개선 ‐ 6. 쿠폰 재고 동기화 실패 재시도 전략</a></li>
+      <br>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-쿠폰-Redis-사용-전략">[성능 개선] 쿠폰 Redis 사용 전략</a></li>
     </ul>
   </details>
   <details>
