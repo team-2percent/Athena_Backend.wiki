@@ -21,5 +21,7 @@
 
 ## 결제
 
+- [[성능 개선] 주문,결제 시나리오 개선 ‐ 1. 동기 처리 방식‐ 이벤트 기반 비동기 구조 개선] (https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0%5D-%EC%A3%BC%EB%AC%B8,%EA%B2%B0%EC%A0%9C-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EA%B0%9C%EC%84%A0-%E2%80%90-1.-%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC-%EB%B0%A9%EC%8B%9D%E2%80%90---%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98-%EB%B9%84%EB%8F%99%EA%B8%B0-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
+
 ## 알림
 
