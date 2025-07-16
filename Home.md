@@ -28,7 +28,7 @@
 - [[성능 개선] 주문,결제 시나리오 개선 ‐ 1. 동기 처리 방식‐ 이벤트 기반 비동기 구조 개선](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0%5D-%EC%A3%BC%EB%AC%B8,%EA%B2%B0%EC%A0%9C-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EA%B0%9C%EC%84%A0-%E2%80%90-1.-%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC-%EB%B0%A9%EC%8B%9D%E2%80%90---%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98-%EB%B9%84%EB%8F%99%EA%B8%B0-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
 
 
-- [[트러블 슈팅 1] 결제 재고차감 로직 ‐ 2. 데드락 문제 해결 과정](https://github.com/team-2percent/Athena_Backend/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-1%5D-%EA%B2%B0%EC%A0%9C-%EC%9E%AC%EA%B3%A0%EC%B0%A8%EA%B0%90-%EB%A1%9C%EC%A7%81-%E2%80%90-2.-%EB%8D%B0%EB%93%9C%EB%9D%BD-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
+- [[트러블 슈팅 1] 결제 재고차감 로직 ‐ 2. 데드락 문제 해결 과정](https://github.com/team-2percent/Athena_Backend/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-1%5D-%EA%B2%B0%EC%A0%9C-%EC%9E%AC%EA%B3%A0%EC%B0%A8%EA%B0%90-%EB%A1%9C%EC%A7%81-%E2%80%90-2.-%EB%8D%B0%EB%93%9C%EB%9D%BD-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95(lock-%EA%B8%B0%EB%B0%98))
 
 
 - [[트러블 슈팅 2] 결제 재고차감 로직 ‐ 3. 데드락 문제 해결 과정](https://github.com/team-2percent/Athena_Backend/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-2%5D-%EA%B2%B0%EC%A0%9C-%EC%9E%AC%EA%B3%A0%EC%B0%A8%EA%B0%90-%EB%A1%9C%EC%A7%81-%E2%80%90-2.-%EB%8D%B0%EB%93%9C%EB%9D%BD-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
