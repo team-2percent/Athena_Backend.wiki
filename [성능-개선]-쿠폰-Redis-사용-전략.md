@@ -448,24 +448,25 @@ redis:
 
 <br>
 
-## 8. TTL 기반 보완책: Jitter 및 분산 TTL 전략 ( 미적용 )
+## 8. TTL 기반 보완책: Jitter 및 분산 TTL 전략
 
 ### Jitter
 
 - TTL에 랜덤한 변동값(오차)을 추가해서 동일한 시간에 많은 키가 한꺼번에 만료되지 않도록 하는 기법
 
 > ex) TTL이 모두 300초로 설정되어 있다면 → 300초 후 수만 개의 키가 동시에 만료됨 → Redis & 후처리 서비스에 부하
-
-<br>
+> 
 
 다음과 같이 TTL을 300 +- N초 식으로 무작위 편차를 주면 만료 시점이 분산되어 트래픽 스파이크 완화 가능
 
 ```java
-int baseTtl = 300;
-int jitter = ThreadLocalRandom.current().nextInt(-30, 30); // -30초 ~ +30초
+int baseTtl = 15;
+int jitter = ThreadLocalRandom.current().nextInt(-5, 10);
 int ttlWithJitter = baseTtl + jitter;
 
-bucket.set("1", ttlWithJitter, TimeUnit.SECONDS);
+// TTL 키에 TTL 설정
+redissonClient.getBucket(ttlKey, StringCodec.INSTANCE)
+        .set("1", ttlWithJitter, TimeUnit.SECONDS);  // TTL이 종료되면 Redis Expired Event 발생
 ```
 
 <br>
@@ -475,15 +476,20 @@ bucket.set("1", ttlWithJitter, TimeUnit.SECONDS);
 - TTL 설정 시 각 인스턴스/사용자/작업마다 다른 TTL을 주어 만료 시점을 균등하게 분산시키는 전략
 
 > ex) 모든 유저의 세션 TTL을 `1800초`로 설정하면, 로그인 시간이 비슷한 유저는 **세션도 동시에 만료됨**
-
-<br>
+> 
 
 다음과 같이 유저 ID 해시값으로 TTL을 분산하여 만료 이벤트를 분산시킬 수 있음
 
 ```java
-long baseTtl = 1800;
-long spread = userId % 60; // 유저 ID 기준 분산
-bucket.set("token", "val", baseTtl + spread, TimeUnit.SECONDS);
+Long id = user.getId(); // userId가 있을 경우
+Long id = couponId; // userId가 없다면 couponId로 분산 TTL 적용
+
+long baseTtl = 15;
+long spread = id % 60;
+long ttlWithSpread = baseTtl + spread;
+
+redissonClient.getBucket("coupon_ttl_" + couponId, StringCodec.INSTANCE)
+        .set("1", ttlWithSpread, TimeUnit.SECONDS);
 ```
 
 <br>
@@ -494,18 +500,3 @@ bucket.set("token", "val", baseTtl + spread, TimeUnit.SECONDS);
 | --- | --- | --- | --- |
 | **Jitter** | TTL에 **무작위 ± 편차**를 주어 만료 시점 분산 | `baseTtl + Random(-x, +x)` | 대규모 TTL 키 동시 만료 시점 분산 필요할 때 |
 | **분산 TTL** | **식별자 기반 TTL 분산** (ID, 해시 등) | `baseTtl + (userId % N)` | 사용자별 세션 등 개별 TTL 만료 시점 분산 필요할 때 |
-
-<br>
-
-### 현재 미적용 상태
-
-- **현재 구현은 단일 TTL 키로 동기화 시점을 맞추는 구조로, Jitter 및 분산 TTL 전략은 적용하지 않았음**
-- 이로 인해 TTL 만료 시점 집중으로 인한 부하 스파이크 가능성 존재
-
-
-
-## 향후 개선 방향
-
-- TTL 키 생성 시 만료 시간을 일정 범위 내 랜덤하게 조정하여 Jitter 적용
-- TTL 키를 분산하여 여러 개의 만료 이벤트로 나누는 분산 TTL 설계 도입
-- Kafka 기반 재시도 및 이벤트 처리 안정화와 함께 병행 적용
