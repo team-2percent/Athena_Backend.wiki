@@ -39,6 +39,7 @@
     <summary>쿠폰</summary>
     <ul>
       <li><a href="/team-2percent/Athena_Backend/wiki/%5B트러블-슈팅%5D-쿠폰-발급-비동기-리스너-예외-누락-문제">[트러블 슈팅] 쿠폰 발급 비동기 리스너 예외 누락 문제</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B트러블-슈팅%5D-Redis-캐시-환경에서-RDB-저장-권한-문제-대응">[트러블 슈팅] Redis 캐시 환경에서 RDB 저장 권한 문제 대응</a></li>
     </ul>
   </details>
   <details>
