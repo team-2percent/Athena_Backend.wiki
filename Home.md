@@ -23,6 +23,10 @@
 ### 트러블 슈팅
 - [[트러블 슈팅] 쿠폰 발급 비동기 리스너 예외 누락 문제](https://github.com/team-2percent/Athena_Backend/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EB%B9%84%EB%8F%99%EA%B8%B0-%EB%A6%AC%EC%8A%A4%EB%84%88-%EC%98%88%EC%99%B8-%EB%88%84%EB%9D%BD-%EB%AC%B8%EC%A0%9C)
 
+- [[트러블 슈팅] Redis 캐시 환경에서 RDB 저장 권한 문제 대응](https://github.com/team-2percent/Athena_Backend/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-Redis-%EC%BA%90%EC%8B%9C-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-RDB-%EC%A0%80%EC%9E%A5-%EA%B6%8C%ED%95%9C-%EB%AC%B8%EC%A0%9C-%EB%8C%80%EC%9D%91)
+
+
+
 ## 결제
 
 - [[성능 개선] 주문,결제 시나리오 개선 ‐ 1. 동기 처리 방식‐ 이벤트 기반 비동기 구조 개선](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0%5D-%EC%A3%BC%EB%AC%B8,%EA%B2%B0%EC%A0%9C-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EA%B0%9C%EC%84%A0-%E2%80%90-1.-%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC-%EB%B0%A9%EC%8B%9D%E2%80%90---%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98-%EB%B9%84%EB%8F%99%EA%B8%B0-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
