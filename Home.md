@@ -16,6 +16,8 @@
 
 - [[성능 개선] 쿠폰 발급 개선 ‐ 6. 쿠폰 재고 동기화 실패 재시도 전략](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%5D-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EA%B0%9C%EC%84%A0-%E2%80%90-6.-%EC%BF%A0%ED%8F%B0-%EC%9E%AC%EA%B3%A0-%EB%8F%99%EA%B8%B0%ED%99%94-%EC%8B%A4%ED%8C%A8-%EC%9E%AC%EC%8B%9C%EB%8F%84-%EC%A0%84%EB%9E%B5)
 
+- [[성능 개선] 쿠폰 발급 개선 ‐ 7. Kafka 기반 이벤트 구조 전환 및 스파이크 테스트](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%5D-%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EA%B0%9C%EC%84%A0-%E2%80%90-7.-Kafka-%EA%B8%B0%EB%B0%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EC%A0%84%ED%99%98-%EB%B0%8F-%EC%8A%A4%ED%8C%8C%EC%9D%B4%ED%81%AC-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+
 <br>
 
 - [[성능 개선] 쿠폰 Redis 사용 전략](https://github.com/team-2percent/Athena_Backend/wiki/%5B%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%5D-%EC%BF%A0%ED%8F%B0-Redis-%EC%82%AC%EC%9A%A9-%EC%A0%84%EB%9E%B5)
