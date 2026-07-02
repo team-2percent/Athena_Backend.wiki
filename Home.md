@@ -40,4 +40,16 @@
 - [[트러블 슈팅 2] 결제 재고차감 로직 ‐ 3. 데드락 문제 해결 과정](https://github.com/team-2percent/Athena_Backend/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-2%5D-%EA%B2%B0%EC%A0%9C-%EC%9E%AC%EA%B3%A0%EC%B0%A8%EA%B0%90-%EB%A1%9C%EC%A7%81-%E2%80%90-2.-%EB%8D%B0%EB%93%9C%EB%9D%BD-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
 
 ## 알림
+### 성능 개선
+- [[성능 개선] 알림 ‐ 1. 이벤트 기반 구조 개선](https://github.com/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-1.-이벤트-기반-구조-개선)
+
+- [[성능 개선] 알림 ‐ 2. 동기 발송 부하 테스트와 FCM 429 한계](https://github.com/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-2.-동기-발송-부하-테스트와-FCM-429-한계)
+
+- [[성능 개선] 알림 ‐ 3. sendAsync 기반 논블로킹 전환](https://github.com/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-3.-sendAsync-기반-논블로킹-전환)
+
+- [[성능 개선] 알림 ‐ 4. @Async 도입과 스레드 풀 병목 분석](https://github.com/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-4.-@Async-도입과-스레드-풀-병목-분석)
+
+- [[성능 개선] 알림 ‐ 5. 커스텀 TaskExecutor 튜닝](https://github.com/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-5.-커스텀-TaskExecutor-튜닝)
+
+- [[성능 개선] 알림 ‐ 6. 서버 환경 검증과 남은 과제](https://github.com/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-6.-서버-환경-검증과-남은-과제)
 
