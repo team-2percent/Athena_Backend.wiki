@@ -27,10 +27,12 @@
   <details>
     <summary>알림</summary>
     <ul>
-<!-- 사이드바에 페이지를 추가하고 싶으시면 이 줄과, 두 번째 줄 아래를 삭제하시면 됩니다!
-      <li><a href="/wiki/알림-성능개선1">알림 성능 개선 1</a></li>
-      <li><a href="/wiki/알림-트러블슈팅">알림 트러블 슈팅</a></li>
---> 
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-1.-이벤트-기반-구조-개선">[성능 개선] 알림 ‐ 1. 이벤트 기반 구조 개선</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-2.-동기-발송-부하-테스트와-FCM-429-한계">[성능 개선] 알림 ‐ 2. 동기 발송 부하 테스트와 FCM 429 한계</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-3.-sendAsync-기반-논블로킹-전환">[성능 개선] 알림 ‐ 3. sendAsync 기반 논블로킹 전환</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-4.-@Async-도입과-스레드-풀-병목-분석">[성능 개선] 알림 ‐ 4. @Async 도입과 스레드 풀 병목 분석</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-5.-커스텀-TaskExecutor-튜닝">[성능 개선] 알림 ‐ 5. 커스텀 TaskExecutor 튜닝</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-6.-서버-환경-검증과-남은-과제">[성능 개선] 알림 ‐ 6. 서버 환경 검증과 남은 과제</a></li>
     </ul>
   </details>
 </div>
