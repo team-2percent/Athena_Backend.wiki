@@ -53,3 +53,8 @@
 
 - [[성능 개선] 알림 ‐ 6. 서버 환경 검증과 남은 과제](https://github.com/team-2percent/Athena_Backend/wiki/%5B성능-개선%5D-알림-‐-6.-서버-환경-검증과-남은-과제)
 
+### 트러블 슈팅
+- [[트러블 슈팅] 알림 ‐ 스레드 과잉 생성으로 인한 서버 다운](https://github.com/team-2percent/Athena_Backend/wiki/%5B트러블-슈팅%5D-알림-‐-스레드-과잉-생성으로-인한-서버-다운)
+
+- [[트러블 슈팅] 알림 ‐ 로컬은 통과하는데 서버에서만 터지는 부하 테스트](https://github.com/team-2percent/Athena_Backend/wiki/%5B트러블-슈팅%5D-알림-‐-로컬은-통과하는데-서버에서만-터지는-부하-테스트)
+
