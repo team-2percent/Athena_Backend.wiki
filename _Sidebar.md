@@ -57,9 +57,8 @@
   <details>
     <summary>알림</summary>
     <ul>
-<!-- 사이드바에 페이지를 추가하고 싶으시면 이 줄과, 두 번째 줄 아래를 삭제하시면 됩니다!
-      <li><a href="/wiki/결제-트러블슈팅1">결제 트러블 슈팅 1</a></li>
---> 
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B트러블-슈팅%5D-알림-‐-스레드-과잉-생성으로-인한-서버-다운">[트러블 슈팅] 알림 ‐ 스레드 과잉 생성으로 인한 서버 다운</a></li>
+      <li><a href="/team-2percent/Athena_Backend/wiki/%5B트러블-슈팅%5D-알림-‐-로컬은-통과하는데-서버에서만-터지는-부하-테스트">[트러블 슈팅] 알림 ‐ 로컬은 통과하는데 서버에서만 터지는 부하 테스트</a></li>
     </ul>
   </details>
 </div>
